@@ -71,13 +71,7 @@ npm run dev
 | `VITE_API_URL` | Backend base URL (e.g., `http://localhost:5000/api`) |
 | `VITE_RAZORPAY_KEY_ID` | Razorpay public test key ID |
 
-## Test Login Credentials
 
-| Role | Email | Password |
-| --- | --- | --- |
-| Admin | `admin@example.com` | `Password@123` |
-| Sales Person | `sales@example.com` | `Password@123` |
-| User | `user@example.com` | `Password@123` |
 
 ## Screenshots
 
